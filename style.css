@@ -1,0 +1,264 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  transition: background 0.3s, color 0.3s;
+}
+
+.navbar, .panel {
+  display: flex;
+  background-color: #0f1111;
+  color: white;
+  padding: 10px;
+  align-items: center;
+  justify-content: space-evenly;
+}
+
+.logo {
+  display: inline-block;
+  width: 100px;
+  height: 50px;
+  background: url('images/logo.png') no-repeat center;
+  background-size: contain;
+}
+
+.border {
+  border: 2px solid transparent;
+  padding: 5px;
+}
+
+.border:hover {
+  border: 1.5px solid white;
+  cursor: pointer;
+}
+
+.nav-search {
+  display: flex;
+  width: 50%;
+  position: relative;
+  height: 40px;
+  border-radius: 5px;
+  overflow: hidden;
+}
+
+.select {
+  background-color: #f3f3f3;
+  border: none;
+  width: 50px;
+  text-align: center;
+}
+
+.input {
+  flex: 1;
+  border: none;
+  padding: 0 10px;
+}
+
+.searchicon {
+  width: 45px;
+  background-color: orangered;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  cursor: pointer;
+}
+
+.suggestion-box {
+  position: absolute;
+  background: white;
+  width: 100%;
+  top: 100%;
+  border: 1px solid #ccc;
+  z-index: 10;
+}
+
+.suggestion-item {
+  padding: 8px;
+  cursor: pointer;
+}
+.suggestion-item:hover {
+  background: #f3f3f3;
+}
+
+.theme-toggle {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  background-color: orangered;
+  color: white;
+  border: none;
+  padding: 10px 16px;
+  border-radius: 25px;
+  font-size: 14px;
+  cursor: pointer;
+  z-index: 1000;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+  transition: background-color 0.3s ease;
+}
+
+.theme-toggle:hover {
+  background-color: #d14300;
+}
+
+
+.dark-theme {
+  background: #111;
+  color: white;
+}
+.dark-theme .navbar,
+.dark-theme .panel {
+  background-color: #1f1f1f;
+}
+.dark-theme .box {
+  background: #222;
+  color: white;
+}
+
+.shop {
+  display: flex;
+  justify-content: space-evenly;
+  flex-wrap: wrap;
+  padding: 20px;
+  background-color: #e2e7e6;
+}
+.box {
+  width: 23%;
+  background-color: white;
+  margin: 10px;
+  padding: 15px;
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  transition: 0.3s;
+}
+.box:hover {
+  transform: translateY(-5px);
+}
+.box-image {
+  height: 200px;
+  background-size: cover;
+  background-position: center;
+  margin: 15px 0;
+  border-radius: 8px;
+}
+.add-cart-btn {
+  background-color: orangered;
+  color: white;
+  border: none;
+  padding: 10px;
+  width: 100%;
+  font-weight: bold;
+  border-radius: 5px;
+  cursor: pointer;
+}
+.add-cart-btn:hover {
+  background-color: #e45500;
+}
+
+/* Auth pages */
+.auth-body {
+  background-color: #f7f7f7;
+}
+.auth-container {
+  max-width: 400px;
+  margin: 60px auto;
+  background-color: white;
+  padding: 30px;
+  border-radius: 8px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.1);
+}
+.auth-container h2 {
+  margin-bottom: 20px;
+}
+.auth-container label {
+  display: block;
+  margin-top: 10px;
+  font-weight: bold;
+}
+.auth-container input {
+  width: 100%;
+  padding: 10px;
+  margin-top: 5px;
+  margin-bottom: 15px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+.auth-container button {
+  width: 100%;
+  background-color: orangered;
+  color: white;
+  padding: 12px;
+  font-weight: bold;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+.hero-section {
+  height: 350px;
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  justify-content: center;
+  align-items: flex-end;
+}
+
+.hero-sms {
+  background-color: white;
+  color: black;
+  padding: 10px 20px;
+  margin-bottom: 30px;
+  border-radius: 5px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+  font-size: 1rem;
+}
+
+.hero-sms a {
+  color: #007185;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.hero-sms a:hover {
+  text-decoration: underline;
+}
+a {
+  text-decoration: none;
+  color: inherit; /* optional: keeps text same color as parent */
+}
+/* Toast message style */
+.toast {
+  position: fixed;
+  bottom: 80px;
+  right: 20px;
+  background-color: #28a745;
+  color: white;
+  padding: 12px 20px;
+  border-radius: 6px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+  opacity: 0;
+  transform: translateY(20px);
+  transition: all 0.4s ease;
+  z-index: 999;
+}
+
+.toast.show {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Cart shake animation */
+@keyframes cart-shake {
+  0% { transform: rotate(0); }
+  25% { transform: rotate(-10deg); }
+  50% { transform: rotate(10deg); }
+  75% { transform: rotate(-5deg); }
+  100% { transform: rotate(0); }
+}
+
+.nav-cart.shake {
+  animation: cart-shake 0.6s ease;
+}

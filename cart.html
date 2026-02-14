@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Your Cart - Amazon Clone</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="auth-body">
+  <div class="auth-container">
+    <h2>Your Cart</h2>
+    <ul id="cartList"></ul>
+    <button onclick="placeOrder()">Place Order</button>
+  </div>
+  <script>
+    const cartList = document.getElementById("cartList");
+    const cart = JSON.parse(localStorage.getItem("cart")) || [];
+    if (cart.length === 0) {
+      cartList.innerHTML = "<p>Your cart is empty.</p>";
+    } else {
+      cart.forEach((item, index) => {
+        const li = document.createElement("li");
+        li.textContent = item;
+        cartList.appendChild(li);
+      });
+    }
+    function placeOrder() {
+      if (cart.length > 0) {
+        window.location.href = "order.html";
+      } else {
+        alert("Cart is empty.");
+      }
+    }
+  </script>
+</body>
+</html>

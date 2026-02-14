@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Amazon Clone Project</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"/>
+</head>
+<body>
+  <header>
+    <div class="navbar">
+      <div class="nav_logo border">
+  <a href="index.html"><img src="logo.png" alt="Amazon Logo" class="logo" /></a>
+</div>
+
+      <div class="nav-add border">
+        <p class="add1">Deliver to</p>
+        <div class="add-icon"><i class="fa-solid fa-location-dot"></i><p class="add2">India</p></div>
+      </div>
+      <div class="nav-search">
+        <select class="select"><option>All</option></select>
+        <input type="text" placeholder="Search Amazon" class="input" />
+        <div class="searchicon"><i class="fa-solid fa-magnifying-glass"></i></div>
+      </div>
+      <div class="nav-sign border">
+        <span><a href="login.html">Hello, Sign in</a></span>
+        <p class="k2"><a href="login.html">Account & Lists</a></p>
+      </div>
+      <div class="box8 border"><a href="return.html"<span>Returns</span><p class="k2">Orders</p></div>
+      <div class="nav-cart border"><a href="cart.html"><i class="fa-solid fa-cart-shopping"></i>Cart</a></div>
+    </div>
+
+    <div class="panel">
+      <div class="panel-all border"><i class="fa-solid fa-bars"></i> All</div>
+      <div class="panel-opp">
+        <a href="#fresh" class="border">Fresh</a>
+        <a href="#mxplayer" class="border">MX Player</a>
+        <a href="#sell" class="border">Sell</a>
+        <a href="#electronics" class="border">Electronics</a>
+        <a href="#fashion" class="border">Fashion</a>
+        <a href="#home" class="border">Home & Kitchen</a>
+        <a href="#computers" class="border">Computers</a>
+        <a href="#books" class="border">Books</a>
+      </div>
+      <div class="panel-deal border">Shop deals in Electronics</div>
+    </div>
+  </header>
+
+  <section class="hero-section" style="background-image: url('hero.jpg');">
+  <div class="hero-sms">
+    <p>
+      Welcome to Aditya’s Amazon Clone! 
+      <a href="https://www.amazon.in" target="_blank">Go to Real Amazon</a>
+    </p>
+  </div>
+</section>
+
+
+  <!-- Section 1 -->
+  <section class="shop" id="electronics">
+    <div class="box">
+      <div class="box-cont">
+        <h3>Makeup & Personal Care</h3>
+        <div class="box-image" style="background-image: url('makeup.jpg');"></div>
+        <button class="add-cart-btn" data-product="Makeup & Personal Care">Add to Cart</button>
+      </div>
+    </div>
+    <div class="box">
+      <div class="box-cont">
+        <h3>Toys for Kids</h3>
+        <div class="box-image" style="background-image: url('toy.jpg');"></div>
+        <button class="add-cart-btn" data-product="Toys for Kids">Add to Cart</button>
+      </div>
+    </div>
+    <div class="box" id="fashion">
+      <div class="box-cont">
+        <h3>Women's Fashion</h3>
+        <div class="box-image" style="background-image: url('girl-fashion.jpg');"></div>
+        <button class="add-cart-btn" data-product="Women's Fashion">Add to Cart</button>
+      </div>
+    </div>
+    <div class="box">
+      <div class="box-cont">
+        <h3>Electronic Items</h3>
+        <div class="box-image" style="background-image: url('phone.jpg');"></div>
+        <button class="add-cart-btn" data-product="Electronic Items">Add to Cart</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section 2 -->
+  <section class="shop shop2" id="home">
+    <div class="box" id="fresh">
+      <div class="box-cont">
+        <h3>Daily Use Items</h3>
+        <div class="box-image" style="background-image: url('daily-item.jpg');"></div>
+        <button class="add-cart-btn" data-product="Daily Use Items">Add to Cart</button>
+      </div>
+    </div>
+    <div class="box" id="mxplayer">
+      <div class="box-cont">
+        <h3>Pets</h3>
+        <div class="box-image" style="background-image: url('pet.jpg');"></div>
+        <button class="add-cart-btn" data-product="Pets">Add to Cart</button>
+      </div>
+    </div>
+    <div class="box" id="computers">
+      <div class="box-cont">
+        <h3>Clothes</h3>
+        <div class="box-image" style="background-image: url('box1_image (1).jpg');"></div>
+        <button class="add-cart-btn" data-product="Clothes">Add to Cart</button>
+      </div>
+    </div>
+    <div class="box" id="books">
+      <div class="box-cont">
+        <h3>Furniture</h3>
+        <div class="box-image" style="background-image: url('office-items.jpg');"></div>
+        <button class="add-cart-btn" data-product="Furniture">Add to Cart</button>
+      </div>
+    </div>
+  </section>
+
+  <script src="script.js"></script>
+</body> 
+<footer style="background-color: #232f3e; color: white; padding: 40px 20px; margin-top: 50px;">
+  <div style="display: flex; justify-content: space-around; flex-wrap: wrap;">
+    <div>
+      <h4>Get to Know Us</h4>
+      <ul style="list-style: none; padding: 0;">
+        <li>Careers</li>
+        <li>Blog</li>
+        <li>About Amazon</li>
+      </ul>
+    </div>
+    <div>
+      <h4>Connect with Us</h4>
+      <ul style="list-style: none; padding: 0;">
+        <li><a href="https://www.facebook.com/AmazonIN" target="_blank" style="color:white;">Facebook</a></li>
+        <li><a href="https://twitter.com/AmazonIN" target="_blank" style="color:white;">Twitter</a></li>
+        <li><a href="https://www.instagram.com/amazondotin/" target="_blank" style="color:white;">Instagram</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Let Us Help You</h4>
+      <ul style="list-style: none; padding: 0;">
+        <li>Your Account</li>
+        <li>Returns Centre</li>
+        <li>Help</li>
+      </ul>
+    </div>
+  </div>
+  <p style="text-align: center; margin-top: 20px;">© 2025 Amazon Clone by Aditya Sharma</p>
+</footer>
+
+
+<script>
+  document.querySelector('.searchicon').addEventListener('click', function() {
+    const input = document.querySelector('.input').value.toLowerCase();
+    const items = document.querySelectorAll('.product-title');
+    items.forEach(item => {
+      const container = item.closest('.product-card');
+      if (item.textContent.toLowerCase().includes(input)) {
+        container.style.display = 'block';
+      } else {
+        container.style.display = 'none';
+      }
+    });
+  });
+</script>
+
+</html>

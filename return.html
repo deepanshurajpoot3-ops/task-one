@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Amazon Clone - Your Orders</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    body { font-family: Arial, sans-serif; background-color: #f2f2f2; margin: 0; padding: 0; }
+    .order-container {
+      max-width: 800px;
+      margin: 40px auto;
+      background: #fff;
+      padding: 30px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    }
+    .order-header {
+      text-align: center;
+      margin-bottom: 20px;
+    }
+    .order {
+      border-top: 1px solid #ccc;
+      padding: 15px 0;
+    }
+    .order h3 { margin: 0; }
+    .order p { margin: 5px 0; }
+    .btn {
+      background-color: #f0c14b;
+      border: 1px solid #a88734;
+      padding: 8px 16px;
+      margin-top: 10px;
+      cursor: pointer;
+      font-weight: bold;
+    }
+    .btn:hover {
+      background-color: #ddb347;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="order-container">
+    <div class="order-header">
+      <h2>Your Orders</h2>
+      <p>Track, return, or reorder items</p>
+    </div>
+
+    <div class="order">
+      <h3>Order #123-4567890-0001</h3>
+      <p><strong>Product:</strong> Wireless Headphones</p>
+      <p><strong>Status:</strong> Delivered on June 20, 2025</p>
+      <button class="btn">Return or Replace Items</button>
+      <button class="btn">Track Package</button>
+    </div>
+
+    <div class="order">
+      <h3>Order #123-4567890-0002</h3>
+      <p><strong>Product:</strong> Kitchen Mixer</p>
+      <p><strong>Status:</strong> Arriving June 30, 2025</p>
+      <button class="btn">Cancel Order</button>
+      <button class="btn">Track Package</button>
+    </div>
+  </div>
+<script>
+  // Confirm actions for buttons
+  const returnBtns = document.querySelectorAll('.btn');
+
+  returnBtns.forEach(button => {
+    button.addEventListener('click', () => {
+      let action = button.innerText;
+      alert(`You clicked "${action}". This function will be available soon.`);
+    });
+  });
+</script>
+
+</body>
+</html>
